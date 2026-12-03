@@ -1,6 +1,6 @@
-# Predicting CSC310 Final Exam Grades with Linear Regression
+# Predicting CSC310 and CSC142 Final Exam Grades with Linear Regression
 
-This is a new project using the professor's supplied anonymized gradebook.
+This is a new project using our professor's supplied anonymized gradebook.
 It replaces the earlier KNN experiment with **linear regression written from
 scratch using batch gradient descent**. NumPy performs arithmetic, Pandas loads
 the CSV, and Matplotlib draws graphs. No scikit-learn estimator is used.
