@@ -87,7 +87,7 @@ def leave_one_out(X, y):
     return np.array(predictions), np.array(baseline), diagnostics
 
 
-
+'''
 class RidgeRegression:
     """Ridge regression with standardized features and an unpenalized intercept."""
 
@@ -166,3 +166,4 @@ def leave_one_out_ridge(X, y, alpha=1.0):
         })
 
     return np.array(predictions), np.array(baseline), diagnostics
+'''

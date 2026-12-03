@@ -10,10 +10,10 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from regression import (
     LinearRegressionGD,
-    RidgeRegression,
+    # RidgeRegression,
     regression_metrics,
     leave_one_out,
-    leave_one_out_ridge
+    # leave_one_out_ridge
 )
 
 ROOT = Path(__file__).resolve().parent
@@ -98,7 +98,7 @@ def run(csv_path, out, demo=None, new_student=None):
         ('Multiple regression', [0, 1, 2])
     ]
 
-
+    '''
 # Test Ridge regression with different regularization strengths.
     ridge_alphas = [0.1, 1.0, 10.0, 20.0, 50.0]
 
@@ -117,7 +117,7 @@ def run(csv_path, out, demo=None, new_student=None):
                 'Model': ridge_name,
                 **regression_metrics(y, pred)
             })
-
+    '''
 
     for name, features in models:
         pred, baseline, diag = leave_one_out(X[:, features], y)
@@ -177,10 +177,41 @@ def run(csv_path, out, demo=None, new_student=None):
     print(f'\nGraphs and tables saved to: {out.resolve()}')
     return summary
 
-if __name__=='__main__':
-    parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--csv',type=Path,default=ROOT/'data/CSC310AnonymizedGrades.csv')
-    parser.add_argument('--out',type=Path,default=ROOT/'results')
-    parser.add_argument('--demo',type=int,help='Held-out student number, starting at 1')
-    parser.add_argument('--predict',nargs=3,type=float,metavar=('ASSIGNMENTS_PCT','QUIZZES_PCT','MIDTERM_PCT'),help='Predict from three percentages using the full-data model')
-    args=parser.parse_args();run(args.csv,args.out,args.demo,args.predict)
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser()
+
+    parser.add_argument('--both', action='store_true',
+                        help='Run both CSC310 and CSC142')
+
+    parser.add_argument('--csv', default='data/CSC310_prepared_grades.csv')
+    parser.add_argument('--out', default='results/CSC310')
+
+    parser.add_argument('--demo', action='store_true')
+    parser.add_argument('--predict', nargs=3, type=float)
+
+    args = parser.parse_args()
+
+    if args.both:
+        print('\n========== CSC310 ==========')
+        run(
+            ROOT / 'data/CSC310_prepared_grades.csv',
+            ROOT / 'results/CSC310',
+            None,
+            None
+        )
+
+        print('\n========== CSC142 ==========')
+        run(
+            ROOT / 'data/CSC142_prepared_grades.csv',
+            ROOT / 'results/CSC142',
+            None,
+            None
+        )
+
+    else:
+        run(
+            ROOT / args.csv,
+            ROOT / args.out,
+            args.demo,
+            args.predict
+        )
