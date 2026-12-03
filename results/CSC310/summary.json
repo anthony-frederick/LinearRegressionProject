@@ -1,0 +1,3541 @@
+{
+  "data": {
+    "students": 21,
+    "metadata_rows_removed": 0,
+    "selected_source_columns": [
+      "Assignments_1_to_5_pct",
+      "Quizzes_1_to_5_pct",
+      "Midterm_pct",
+      "Final_exam_pct"
+    ],
+    "target_column": "Final_exam_pct",
+    "source_file": "CSC310_prepared_grades.csv"
+  },
+  "evaluation": "Leave-one-out cross-validation; 20 training rows per fold for supplied 21-student file",
+  "features": [
+    "Assignments_1_to_5_pct",
+    "Quizzes_1_to_5_pct",
+    "Midterm_pct"
+  ],
+  "metrics": [
+    {
+      "Model": "Training-mean baseline",
+      "MAE": 17.990476190476187,
+      "RMSE": 20.642028324109365,
+      "R2": -0.10249999999999981
+    },
+    {
+      "Model": "Ridge alpha=0.1: Midterm only",
+      "MAE": 15.872051752680823,
+      "RMSE": 19.98390842786453,
+      "R2": -0.03331972763886393
+    },
+    {
+      "Model": "Ridge alpha=1.0: Midterm only",
+      "MAE": 15.875494432667969,
+      "RMSE": 19.913777478483837,
+      "R2": -0.02607984903733973
+    },
+    {
+      "Model": "Ridge alpha=10.0: Midterm only",
+      "MAE": 16.162964631383637,
+      "RMSE": 19.670332373401855,
+      "R2": -0.0011456289403997122
+    },
+    {
+      "Model": "Ridge alpha=20.0: Midterm only",
+      "MAE": 16.548645599437506,
+      "RMSE": 19.71350751592778,
+      "R2": -0.005545355599039237
+    },
+    {
+      "Model": "Ridge alpha=50.0: Midterm only",
+      "MAE": 17.114417602515843,
+      "RMSE": 19.96837238305632,
+      "R2": -0.03171368932546392
+    },
+    {
+      "Model": "Ridge alpha=0.1: Assignments + midterm",
+      "MAE": 15.9991383185106,
+      "RMSE": 19.9347965575962,
+      "R2": -0.028247055707292912
+    },
+    {
+      "Model": "Ridge alpha=1.0: Assignments + midterm",
+      "MAE": 16.008979782478868,
+      "RMSE": 19.84056044067107,
+      "R2": -0.01854853879372409
+    },
+    {
+      "Model": "Ridge alpha=10.0: Assignments + midterm",
+      "MAE": 16.506154709623434,
+      "RMSE": 19.84057910503208,
+      "R2": -0.018550455127350984
+    },
+    {
+      "Model": "Ridge alpha=20.0: Assignments + midterm",
+      "MAE": 16.79155165368646,
+      "RMSE": 19.979520945209558,
+      "R2": -0.032866045145995226
+    },
+    {
+      "Model": "Ridge alpha=50.0: Assignments + midterm",
+      "MAE": 17.326994280886034,
+      "RMSE": 20.197981948792492,
+      "R2": -0.05557675580733035
+    },
+    {
+      "Model": "Ridge alpha=0.1: Quizzes + midterm",
+      "MAE": 14.862964868468747,
+      "RMSE": 19.32305907790128,
+      "R2": 0.033892124875951724
+    },
+    {
+      "Model": "Ridge alpha=1.0: Quizzes + midterm",
+      "MAE": 14.87137619049476,
+      "RMSE": 19.249166512265546,
+      "R2": 0.04126690884510409
+    },
+    {
+      "Model": "Ridge alpha=10.0: Quizzes + midterm",
+      "MAE": 15.214942181401915,
+      "RMSE": 18.997947366819396,
+      "R2": 0.06612829056685932
+    },
+    {
+      "Model": "Ridge alpha=20.0: Quizzes + midterm",
+      "MAE": 15.692521661738326,
+      "RMSE": 19.077042668350483,
+      "R2": 0.05833601427035573
+    },
+    {
+      "Model": "Ridge alpha=50.0: Quizzes + midterm",
+      "MAE": 16.514650134737188,
+      "RMSE": 19.477325939994365,
+      "R2": 0.018404581356618932
+    },
+    {
+      "Model": "Ridge alpha=0.1: Assignments + quizzes",
+      "MAE": 19.131107584497283,
+      "RMSE": 21.883163218333117,
+      "R2": -0.23906491011044984
+    },
+    {
+      "Model": "Ridge alpha=1.0: Assignments + quizzes",
+      "MAE": 18.9730368123599,
+      "RMSE": 21.694824593597854,
+      "R2": -0.21782853310004913
+    },
+    {
+      "Model": "Ridge alpha=10.0: Assignments + quizzes",
+      "MAE": 17.992102994413965,
+      "RMSE": 20.804542653567356,
+      "R2": -0.11992826379370869
+    },
+    {
+      "Model": "Ridge alpha=20.0: Assignments + quizzes",
+      "MAE": 17.482762943410393,
+      "RMSE": 20.531925253394043,
+      "R2": -0.0907700581060098
+    },
+    {
+      "Model": "Ridge alpha=50.0: Assignments + quizzes",
+      "MAE": 17.49847416369481,
+      "RMSE": 20.4099874466117,
+      "R2": -0.07785250171369107
+    },
+    {
+      "Model": "Ridge alpha=0.1: Multiple regression",
+      "MAE": 16.097903061437837,
+      "RMSE": 20.151425602794117,
+      "R2": -0.050716155518360395
+    },
+    {
+      "Model": "Ridge alpha=1.0: Multiple regression",
+      "MAE": 15.932889884535065,
+      "RMSE": 19.809586036429845,
+      "R2": -0.015370774968374912
+    },
+    {
+      "Model": "Ridge alpha=10.0: Multiple regression",
+      "MAE": 15.633610349456067,
+      "RMSE": 19.198593280213743,
+      "R2": 0.046298039648223765
+    },
+    {
+      "Model": "Ridge alpha=20.0: Multiple regression",
+      "MAE": 15.85497298411247,
+      "RMSE": 19.335096183166048,
+      "R2": 0.032688095610020174
+    },
+    {
+      "Model": "Ridge alpha=50.0: Multiple regression",
+      "MAE": 16.71472502702091,
+      "RMSE": 19.70823771766437,
+      "R2": -0.005007824375892422
+    },
+    {
+      "Model": "Midterm only",
+      "MAE": 15.87165010661585,
+      "RMSE": 19.992649722043037,
+      "R2": -0.03422390784431184
+    },
+    {
+      "Model": "Assignments + midterm",
+      "MAE": 15.997782668673453,
+      "RMSE": 19.949449389449242,
+      "R2": -0.029759212450571004
+    },
+    {
+      "Model": "Quizzes + midterm",
+      "MAE": 14.8617364208873,
+      "RMSE": 19.332247929160133,
+      "R2": 0.0329730641511542
+    },
+    {
+      "Model": "Assignments + quizzes",
+      "MAE": 19.149801612376056,
+      "RMSE": 21.90623648440568,
+      "R2": -0.24167918905260355
+    },
+    {
+      "Model": "Multiple regression",
+      "MAE": 16.122911947567395,
+      "RMSE": 20.199777915212014,
+      "R2": -0.055764483937405185
+    }
+  ],
+  "fold_diagnostics": {
+    "Ridge alpha=0.1: Midterm only": [
+      {
+        "held_out_student": 1,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 2,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 3,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 4,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 5,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 6,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 7,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 8,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 9,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 10,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 11,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 12,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 13,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 14,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 15,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 16,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 17,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 18,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 19,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 20,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 21,
+        "training_rows": 20,
+        "alpha": 0.1
+      }
+    ],
+    "Ridge alpha=1.0: Midterm only": [
+      {
+        "held_out_student": 1,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 2,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 3,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 4,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 5,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 6,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 7,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 8,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 9,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 10,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 11,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 12,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 13,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 14,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 15,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 16,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 17,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 18,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 19,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 20,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 21,
+        "training_rows": 20,
+        "alpha": 1.0
+      }
+    ],
+    "Ridge alpha=10.0: Midterm only": [
+      {
+        "held_out_student": 1,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 2,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 3,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 4,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 5,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 6,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 7,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 8,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 9,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 10,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 11,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 12,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 13,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 14,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 15,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 16,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 17,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 18,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 19,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 20,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 21,
+        "training_rows": 20,
+        "alpha": 10.0
+      }
+    ],
+    "Ridge alpha=20.0: Midterm only": [
+      {
+        "held_out_student": 1,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 2,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 3,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 4,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 5,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 6,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 7,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 8,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 9,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 10,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 11,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 12,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 13,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 14,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 15,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 16,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 17,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 18,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 19,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 20,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 21,
+        "training_rows": 20,
+        "alpha": 20.0
+      }
+    ],
+    "Ridge alpha=50.0: Midterm only": [
+      {
+        "held_out_student": 1,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 2,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 3,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 4,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 5,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 6,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 7,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 8,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 9,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 10,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 11,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 12,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 13,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 14,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 15,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 16,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 17,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 18,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 19,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 20,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 21,
+        "training_rows": 20,
+        "alpha": 50.0
+      }
+    ],
+    "Ridge alpha=0.1: Assignments + midterm": [
+      {
+        "held_out_student": 1,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 2,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 3,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 4,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 5,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 6,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 7,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 8,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 9,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 10,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 11,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 12,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 13,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 14,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 15,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 16,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 17,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 18,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 19,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 20,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 21,
+        "training_rows": 20,
+        "alpha": 0.1
+      }
+    ],
+    "Ridge alpha=1.0: Assignments + midterm": [
+      {
+        "held_out_student": 1,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 2,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 3,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 4,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 5,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 6,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 7,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 8,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 9,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 10,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 11,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 12,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 13,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 14,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 15,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 16,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 17,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 18,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 19,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 20,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 21,
+        "training_rows": 20,
+        "alpha": 1.0
+      }
+    ],
+    "Ridge alpha=10.0: Assignments + midterm": [
+      {
+        "held_out_student": 1,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 2,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 3,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 4,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 5,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 6,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 7,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 8,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 9,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 10,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 11,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 12,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 13,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 14,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 15,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 16,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 17,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 18,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 19,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 20,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 21,
+        "training_rows": 20,
+        "alpha": 10.0
+      }
+    ],
+    "Ridge alpha=20.0: Assignments + midterm": [
+      {
+        "held_out_student": 1,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 2,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 3,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 4,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 5,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 6,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 7,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 8,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 9,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 10,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 11,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 12,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 13,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 14,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 15,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 16,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 17,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 18,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 19,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 20,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 21,
+        "training_rows": 20,
+        "alpha": 20.0
+      }
+    ],
+    "Ridge alpha=50.0: Assignments + midterm": [
+      {
+        "held_out_student": 1,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 2,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 3,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 4,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 5,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 6,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 7,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 8,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 9,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 10,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 11,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 12,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 13,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 14,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 15,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 16,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 17,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 18,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 19,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 20,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 21,
+        "training_rows": 20,
+        "alpha": 50.0
+      }
+    ],
+    "Ridge alpha=0.1: Quizzes + midterm": [
+      {
+        "held_out_student": 1,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 2,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 3,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 4,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 5,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 6,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 7,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 8,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 9,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 10,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 11,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 12,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 13,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 14,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 15,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 16,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 17,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 18,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 19,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 20,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 21,
+        "training_rows": 20,
+        "alpha": 0.1
+      }
+    ],
+    "Ridge alpha=1.0: Quizzes + midterm": [
+      {
+        "held_out_student": 1,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 2,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 3,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 4,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 5,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 6,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 7,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 8,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 9,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 10,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 11,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 12,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 13,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 14,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 15,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 16,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 17,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 18,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 19,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 20,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 21,
+        "training_rows": 20,
+        "alpha": 1.0
+      }
+    ],
+    "Ridge alpha=10.0: Quizzes + midterm": [
+      {
+        "held_out_student": 1,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 2,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 3,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 4,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 5,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 6,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 7,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 8,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 9,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 10,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 11,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 12,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 13,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 14,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 15,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 16,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 17,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 18,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 19,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 20,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 21,
+        "training_rows": 20,
+        "alpha": 10.0
+      }
+    ],
+    "Ridge alpha=20.0: Quizzes + midterm": [
+      {
+        "held_out_student": 1,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 2,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 3,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 4,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 5,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 6,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 7,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 8,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 9,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 10,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 11,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 12,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 13,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 14,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 15,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 16,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 17,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 18,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 19,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 20,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 21,
+        "training_rows": 20,
+        "alpha": 20.0
+      }
+    ],
+    "Ridge alpha=50.0: Quizzes + midterm": [
+      {
+        "held_out_student": 1,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 2,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 3,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 4,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 5,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 6,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 7,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 8,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 9,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 10,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 11,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 12,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 13,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 14,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 15,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 16,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 17,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 18,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 19,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 20,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 21,
+        "training_rows": 20,
+        "alpha": 50.0
+      }
+    ],
+    "Ridge alpha=0.1: Assignments + quizzes": [
+      {
+        "held_out_student": 1,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 2,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 3,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 4,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 5,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 6,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 7,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 8,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 9,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 10,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 11,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 12,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 13,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 14,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 15,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 16,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 17,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 18,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 19,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 20,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 21,
+        "training_rows": 20,
+        "alpha": 0.1
+      }
+    ],
+    "Ridge alpha=1.0: Assignments + quizzes": [
+      {
+        "held_out_student": 1,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 2,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 3,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 4,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 5,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 6,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 7,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 8,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 9,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 10,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 11,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 12,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 13,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 14,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 15,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 16,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 17,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 18,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 19,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 20,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 21,
+        "training_rows": 20,
+        "alpha": 1.0
+      }
+    ],
+    "Ridge alpha=10.0: Assignments + quizzes": [
+      {
+        "held_out_student": 1,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 2,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 3,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 4,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 5,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 6,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 7,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 8,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 9,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 10,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 11,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 12,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 13,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 14,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 15,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 16,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 17,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 18,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 19,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 20,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 21,
+        "training_rows": 20,
+        "alpha": 10.0
+      }
+    ],
+    "Ridge alpha=20.0: Assignments + quizzes": [
+      {
+        "held_out_student": 1,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 2,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 3,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 4,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 5,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 6,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 7,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 8,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 9,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 10,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 11,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 12,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 13,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 14,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 15,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 16,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 17,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 18,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 19,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 20,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 21,
+        "training_rows": 20,
+        "alpha": 20.0
+      }
+    ],
+    "Ridge alpha=50.0: Assignments + quizzes": [
+      {
+        "held_out_student": 1,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 2,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 3,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 4,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 5,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 6,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 7,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 8,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 9,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 10,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 11,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 12,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 13,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 14,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 15,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 16,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 17,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 18,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 19,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 20,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 21,
+        "training_rows": 20,
+        "alpha": 50.0
+      }
+    ],
+    "Ridge alpha=0.1: Multiple regression": [
+      {
+        "held_out_student": 1,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 2,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 3,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 4,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 5,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 6,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 7,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 8,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 9,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 10,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 11,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 12,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 13,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 14,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 15,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 16,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 17,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 18,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 19,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 20,
+        "training_rows": 20,
+        "alpha": 0.1
+      },
+      {
+        "held_out_student": 21,
+        "training_rows": 20,
+        "alpha": 0.1
+      }
+    ],
+    "Ridge alpha=1.0: Multiple regression": [
+      {
+        "held_out_student": 1,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 2,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 3,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 4,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 5,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 6,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 7,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 8,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 9,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 10,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 11,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 12,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 13,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 14,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 15,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 16,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 17,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 18,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 19,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 20,
+        "training_rows": 20,
+        "alpha": 1.0
+      },
+      {
+        "held_out_student": 21,
+        "training_rows": 20,
+        "alpha": 1.0
+      }
+    ],
+    "Ridge alpha=10.0: Multiple regression": [
+      {
+        "held_out_student": 1,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 2,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 3,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 4,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 5,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 6,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 7,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 8,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 9,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 10,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 11,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 12,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 13,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 14,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 15,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 16,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 17,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 18,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 19,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 20,
+        "training_rows": 20,
+        "alpha": 10.0
+      },
+      {
+        "held_out_student": 21,
+        "training_rows": 20,
+        "alpha": 10.0
+      }
+    ],
+    "Ridge alpha=20.0: Multiple regression": [
+      {
+        "held_out_student": 1,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 2,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 3,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 4,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 5,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 6,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 7,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 8,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 9,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 10,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 11,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 12,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 13,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 14,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 15,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 16,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 17,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 18,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 19,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 20,
+        "training_rows": 20,
+        "alpha": 20.0
+      },
+      {
+        "held_out_student": 21,
+        "training_rows": 20,
+        "alpha": 20.0
+      }
+    ],
+    "Ridge alpha=50.0: Multiple regression": [
+      {
+        "held_out_student": 1,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 2,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 3,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 4,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 5,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 6,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 7,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 8,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 9,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 10,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 11,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 12,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 13,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 14,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 15,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 16,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 17,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 18,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 19,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 20,
+        "training_rows": 20,
+        "alpha": 50.0
+      },
+      {
+        "held_out_student": 21,
+        "training_rows": 20,
+        "alpha": 50.0
+      }
+    ],
+    "Midterm only": [
+      {
+        "held_out_student": 1,
+        "training_rows": 20,
+        "iterations": 223,
+        "converged": true
+      },
+      {
+        "held_out_student": 2,
+        "training_rows": 20,
+        "iterations": 223,
+        "converged": true
+      },
+      {
+        "held_out_student": 3,
+        "training_rows": 20,
+        "iterations": 223,
+        "converged": true
+      },
+      {
+        "held_out_student": 4,
+        "training_rows": 20,
+        "iterations": 223,
+        "converged": true
+      },
+      {
+        "held_out_student": 5,
+        "training_rows": 20,
+        "iterations": 222,
+        "converged": true
+      },
+      {
+        "held_out_student": 6,
+        "training_rows": 20,
+        "iterations": 222,
+        "converged": true
+      },
+      {
+        "held_out_student": 7,
+        "training_rows": 20,
+        "iterations": 222,
+        "converged": true
+      },
+      {
+        "held_out_student": 8,
+        "training_rows": 20,
+        "iterations": 223,
+        "converged": true
+      },
+      {
+        "held_out_student": 9,
+        "training_rows": 20,
+        "iterations": 222,
+        "converged": true
+      },
+      {
+        "held_out_student": 10,
+        "training_rows": 20,
+        "iterations": 223,
+        "converged": true
+      },
+      {
+        "held_out_student": 11,
+        "training_rows": 20,
+        "iterations": 222,
+        "converged": true
+      },
+      {
+        "held_out_student": 12,
+        "training_rows": 20,
+        "iterations": 223,
+        "converged": true
+      },
+      {
+        "held_out_student": 13,
+        "training_rows": 20,
+        "iterations": 222,
+        "converged": true
+      },
+      {
+        "held_out_student": 14,
+        "training_rows": 20,
+        "iterations": 222,
+        "converged": true
+      },
+      {
+        "held_out_student": 15,
+        "training_rows": 20,
+        "iterations": 223,
+        "converged": true
+      },
+      {
+        "held_out_student": 16,
+        "training_rows": 20,
+        "iterations": 223,
+        "converged": true
+      },
+      {
+        "held_out_student": 17,
+        "training_rows": 20,
+        "iterations": 223,
+        "converged": true
+      },
+      {
+        "held_out_student": 18,
+        "training_rows": 20,
+        "iterations": 223,
+        "converged": true
+      },
+      {
+        "held_out_student": 19,
+        "training_rows": 20,
+        "iterations": 222,
+        "converged": true
+      },
+      {
+        "held_out_student": 20,
+        "training_rows": 20,
+        "iterations": 223,
+        "converged": true
+      },
+      {
+        "held_out_student": 21,
+        "training_rows": 20,
+        "iterations": 223,
+        "converged": true
+      }
+    ],
+    "Assignments + midterm": [
+      {
+        "held_out_student": 1,
+        "training_rows": 20,
+        "iterations": 485,
+        "converged": true
+      },
+      {
+        "held_out_student": 2,
+        "training_rows": 20,
+        "iterations": 505,
+        "converged": true
+      },
+      {
+        "held_out_student": 3,
+        "training_rows": 20,
+        "iterations": 471,
+        "converged": true
+      },
+      {
+        "held_out_student": 4,
+        "training_rows": 20,
+        "iterations": 507,
+        "converged": true
+      },
+      {
+        "held_out_student": 5,
+        "training_rows": 20,
+        "iterations": 624,
+        "converged": true
+      },
+      {
+        "held_out_student": 6,
+        "training_rows": 20,
+        "iterations": 473,
+        "converged": true
+      },
+      {
+        "held_out_student": 7,
+        "training_rows": 20,
+        "iterations": 501,
+        "converged": true
+      },
+      {
+        "held_out_student": 8,
+        "training_rows": 20,
+        "iterations": 488,
+        "converged": true
+      },
+      {
+        "held_out_student": 9,
+        "training_rows": 20,
+        "iterations": 502,
+        "converged": true
+      },
+      {
+        "held_out_student": 10,
+        "training_rows": 20,
+        "iterations": 491,
+        "converged": true
+      },
+      {
+        "held_out_student": 11,
+        "training_rows": 20,
+        "iterations": 487,
+        "converged": true
+      },
+      {
+        "held_out_student": 12,
+        "training_rows": 20,
+        "iterations": 601,
+        "converged": true
+      },
+      {
+        "held_out_student": 13,
+        "training_rows": 20,
+        "iterations": 548,
+        "converged": true
+      },
+      {
+        "held_out_student": 14,
+        "training_rows": 20,
+        "iterations": 458,
+        "converged": true
+      },
+      {
+        "held_out_student": 15,
+        "training_rows": 20,
+        "iterations": 521,
+        "converged": true
+      },
+      {
+        "held_out_student": 16,
+        "training_rows": 20,
+        "iterations": 589,
+        "converged": true
+      },
+      {
+        "held_out_student": 17,
+        "training_rows": 20,
+        "iterations": 505,
+        "converged": true
+      },
+      {
+        "held_out_student": 18,
+        "training_rows": 20,
+        "iterations": 489,
+        "converged": true
+      },
+      {
+        "held_out_student": 19,
+        "training_rows": 20,
+        "iterations": 495,
+        "converged": true
+      },
+      {
+        "held_out_student": 20,
+        "training_rows": 20,
+        "iterations": 491,
+        "converged": true
+      },
+      {
+        "held_out_student": 21,
+        "training_rows": 20,
+        "iterations": 493,
+        "converged": true
+      }
+    ],
+    "Quizzes + midterm": [
+      {
+        "held_out_student": 1,
+        "training_rows": 20,
+        "iterations": 223,
+        "converged": true
+      },
+      {
+        "held_out_student": 2,
+        "training_rows": 20,
+        "iterations": 250,
+        "converged": true
+      },
+      {
+        "held_out_student": 3,
+        "training_rows": 20,
+        "iterations": 223,
+        "converged": true
+      },
+      {
+        "held_out_student": 4,
+        "training_rows": 20,
+        "iterations": 223,
+        "converged": true
+      },
+      {
+        "held_out_student": 5,
+        "training_rows": 20,
+        "iterations": 222,
+        "converged": true
+      },
+      {
+        "held_out_student": 6,
+        "training_rows": 20,
+        "iterations": 222,
+        "converged": true
+      },
+      {
+        "held_out_student": 7,
+        "training_rows": 20,
+        "iterations": 222,
+        "converged": true
+      },
+      {
+        "held_out_student": 8,
+        "training_rows": 20,
+        "iterations": 223,
+        "converged": true
+      },
+      {
+        "held_out_student": 9,
+        "training_rows": 20,
+        "iterations": 222,
+        "converged": true
+      },
+      {
+        "held_out_student": 10,
+        "training_rows": 20,
+        "iterations": 223,
+        "converged": true
+      },
+      {
+        "held_out_student": 11,
+        "training_rows": 20,
+        "iterations": 222,
+        "converged": true
+      },
+      {
+        "held_out_student": 12,
+        "training_rows": 20,
+        "iterations": 223,
+        "converged": true
+      },
+      {
+        "held_out_student": 13,
+        "training_rows": 20,
+        "iterations": 222,
+        "converged": true
+      },
+      {
+        "held_out_student": 14,
+        "training_rows": 20,
+        "iterations": 222,
+        "converged": true
+      },
+      {
+        "held_out_student": 15,
+        "training_rows": 20,
+        "iterations": 223,
+        "converged": true
+      },
+      {
+        "held_out_student": 16,
+        "training_rows": 20,
+        "iterations": 223,
+        "converged": true
+      },
+      {
+        "held_out_student": 17,
+        "training_rows": 20,
+        "iterations": 223,
+        "converged": true
+      },
+      {
+        "held_out_student": 18,
+        "training_rows": 20,
+        "iterations": 223,
+        "converged": true
+      },
+      {
+        "held_out_student": 19,
+        "training_rows": 20,
+        "iterations": 222,
+        "converged": true
+      },
+      {
+        "held_out_student": 20,
+        "training_rows": 20,
+        "iterations": 223,
+        "converged": true
+      },
+      {
+        "held_out_student": 21,
+        "training_rows": 20,
+        "iterations": 223,
+        "converged": true
+      }
+    ],
+    "Assignments + quizzes": [
+      {
+        "held_out_student": 1,
+        "training_rows": 20,
+        "iterations": 223,
+        "converged": true
+      },
+      {
+        "held_out_student": 2,
+        "training_rows": 20,
+        "iterations": 307,
+        "converged": true
+      },
+      {
+        "held_out_student": 3,
+        "training_rows": 20,
+        "iterations": 223,
+        "converged": true
+      },
+      {
+        "held_out_student": 4,
+        "training_rows": 20,
+        "iterations": 223,
+        "converged": true
+      },
+      {
+        "held_out_student": 5,
+        "training_rows": 20,
+        "iterations": 222,
+        "converged": true
+      },
+      {
+        "held_out_student": 6,
+        "training_rows": 20,
+        "iterations": 222,
+        "converged": true
+      },
+      {
+        "held_out_student": 7,
+        "training_rows": 20,
+        "iterations": 222,
+        "converged": true
+      },
+      {
+        "held_out_student": 8,
+        "training_rows": 20,
+        "iterations": 223,
+        "converged": true
+      },
+      {
+        "held_out_student": 9,
+        "training_rows": 20,
+        "iterations": 222,
+        "converged": true
+      },
+      {
+        "held_out_student": 10,
+        "training_rows": 20,
+        "iterations": 223,
+        "converged": true
+      },
+      {
+        "held_out_student": 11,
+        "training_rows": 20,
+        "iterations": 222,
+        "converged": true
+      },
+      {
+        "held_out_student": 12,
+        "training_rows": 20,
+        "iterations": 223,
+        "converged": true
+      },
+      {
+        "held_out_student": 13,
+        "training_rows": 20,
+        "iterations": 222,
+        "converged": true
+      },
+      {
+        "held_out_student": 14,
+        "training_rows": 20,
+        "iterations": 222,
+        "converged": true
+      },
+      {
+        "held_out_student": 15,
+        "training_rows": 20,
+        "iterations": 223,
+        "converged": true
+      },
+      {
+        "held_out_student": 16,
+        "training_rows": 20,
+        "iterations": 223,
+        "converged": true
+      },
+      {
+        "held_out_student": 17,
+        "training_rows": 20,
+        "iterations": 223,
+        "converged": true
+      },
+      {
+        "held_out_student": 18,
+        "training_rows": 20,
+        "iterations": 240,
+        "converged": true
+      },
+      {
+        "held_out_student": 19,
+        "training_rows": 20,
+        "iterations": 222,
+        "converged": true
+      },
+      {
+        "held_out_student": 20,
+        "training_rows": 20,
+        "iterations": 223,
+        "converged": true
+      },
+      {
+        "held_out_student": 21,
+        "training_rows": 20,
+        "iterations": 223,
+        "converged": true
+      }
+    ],
+    "Multiple regression": [
+      {
+        "held_out_student": 1,
+        "training_rows": 20,
+        "iterations": 490,
+        "converged": true
+      },
+      {
+        "held_out_student": 2,
+        "training_rows": 20,
+        "iterations": 543,
+        "converged": true
+      },
+      {
+        "held_out_student": 3,
+        "training_rows": 20,
+        "iterations": 477,
+        "converged": true
+      },
+      {
+        "held_out_student": 4,
+        "training_rows": 20,
+        "iterations": 512,
+        "converged": true
+      },
+      {
+        "held_out_student": 5,
+        "training_rows": 20,
+        "iterations": 633,
+        "converged": true
+      },
+      {
+        "held_out_student": 6,
+        "training_rows": 20,
+        "iterations": 479,
+        "converged": true
+      },
+      {
+        "held_out_student": 7,
+        "training_rows": 20,
+        "iterations": 508,
+        "converged": true
+      },
+      {
+        "held_out_student": 8,
+        "training_rows": 20,
+        "iterations": 494,
+        "converged": true
+      },
+      {
+        "held_out_student": 9,
+        "training_rows": 20,
+        "iterations": 506,
+        "converged": true
+      },
+      {
+        "held_out_student": 10,
+        "training_rows": 20,
+        "iterations": 495,
+        "converged": true
+      },
+      {
+        "held_out_student": 11,
+        "training_rows": 20,
+        "iterations": 495,
+        "converged": true
+      },
+      {
+        "held_out_student": 12,
+        "training_rows": 20,
+        "iterations": 601,
+        "converged": true
+      },
+      {
+        "held_out_student": 13,
+        "training_rows": 20,
+        "iterations": 554,
+        "converged": true
+      },
+      {
+        "held_out_student": 14,
+        "training_rows": 20,
+        "iterations": 462,
+        "converged": true
+      },
+      {
+        "held_out_student": 15,
+        "training_rows": 20,
+        "iterations": 525,
+        "converged": true
+      },
+      {
+        "held_out_student": 16,
+        "training_rows": 20,
+        "iterations": 591,
+        "converged": true
+      },
+      {
+        "held_out_student": 17,
+        "training_rows": 20,
+        "iterations": 508,
+        "converged": true
+      },
+      {
+        "held_out_student": 18,
+        "training_rows": 20,
+        "iterations": 509,
+        "converged": true
+      },
+      {
+        "held_out_student": 19,
+        "training_rows": 20,
+        "iterations": 500,
+        "converged": true
+      },
+      {
+        "held_out_student": 20,
+        "training_rows": 20,
+        "iterations": 497,
+        "converged": true
+      },
+      {
+        "held_out_student": 21,
+        "training_rows": 20,
+        "iterations": 497,
+        "converged": true
+      }
+    ]
+  },
+  "full_data_model": {
+    "intercept": -9.281454037336971,
+    "coefficients": [
+      -0.5496560517804512,
+      0.7840037196808259,
+      0.6383184132983482
+    ],
+    "iterations": 512,
+    "converged": true
+  },
+  "settings": {
+    "learning_rate": 0.05,
+    "max_iterations": 30000,
+    "gradient_tolerance": 1e-08
+  },
+  "timing_assumption": "Selected input grades available before final exam; confirm with instructor."
+}
