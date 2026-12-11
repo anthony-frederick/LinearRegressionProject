@@ -63,7 +63,7 @@ def regression_metrics(actual, predicted):
     error = predicted-actual
     total = np.sum((actual-actual.mean())**2)
     return {'MAE':float(np.mean(np.abs(error))), # Calculates average absolute difference between predicted and actual final grades
-            'RMSE':float(np.sqrt(np.mean(error**2))), # Square root of the same thing as above tha punishes larger prediction errors
+            'RMSE':float(np.sqrt(np.mean(error**2))), # Square root of the same thing as above that punishes larger prediction errors
             'R2':float(1-np.sum(error**2)/total) if total else None} # Calculate how well the model predicts compared to average
 
 def leave_one_out(X, y):
